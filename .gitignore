@@ -1,5 +1,19 @@
+# Terraform directories
 .terraform/
-.terraform.lock.hcl
-terraform.tfstate
-terraform.tfstate.backup
 
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform lock file (optional but recommended to keep)
+# .terraform.lock.hcl
+
+# Terraform plan files
+*.tfplan
+
+# Crash logs
+crash.log
+
+# Variable files (often contain secrets)
+*.tfvars
+*.tfvars.json
