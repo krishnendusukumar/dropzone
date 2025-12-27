@@ -17,3 +17,4 @@ crash.log
 # Variable files (often contain secrets)
 *.tfvars
 *.tfvars.json
+.terraform.lock.hcl
